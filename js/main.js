@@ -1,0 +1,1 @@
+document.addEventListener("submit",e=>{if(e.target.matches("form")){e.preventDefault();alert("Thanks. This static demo form is not connected to a backend.");}});
